@@ -10,5 +10,5 @@ Currently working on **[Faceless Video Pipeline](https://github.com/mmagdyelsaft
 - Python, ffmpeg, Playwright
 
 **Currently:**
-- Marketing Head @ WalaPlus (Saudi Arabia)
+- Marketing Head @ Private Company (Saudi Arabia)
 - Building YouTube channels as a full-time creator starting June 2026
